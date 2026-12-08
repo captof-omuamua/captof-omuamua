@@ -1,4 +1,4 @@
-﻿# Sisir Kausthubh
+# Sisir Kausthubh
 
 **Applied ML engineer · Physical AI and efficient inference · B.Tech CSE (AI), 2025**
 
