@@ -1,4 +1,4 @@
-# Sisir Kausthubh
+﻿# Sisir Kausthubh
 
 **Applied ML engineer · Physical AI and efficient inference · B.Tech CSE (AI), 2025**
 
@@ -49,6 +49,7 @@ It refuses correctly 98–99% of the time when the company's filings are removed
 | [document-extraction-pipeline](https://github.com/captof-omuamua/document-extraction-pipeline) | Receipts and GST invoices to checked data | **84.0** field F1 on CORD (Donut: 83.3, same scorer; 84.1 in paper) |
 | [site-concierge](https://github.com/captof-omuamua/site-concierge) | Website chat assistant: answers only from the site's pages with cited sources; refuses and takes a lead when unsure | **86.7%** of unanswerable questions refused on a frozen 60-question test (20% false refusals, reported) |
 | [lead-verify](https://github.com/captof-omuamua/lead-verify) | Cleans and verifies B2B lead lists: email, phone and domain checks, fuzzy dedupe, full change log | **99.6%** duplicate-pair F1 on synthetic 5,000-lead lists |
+| [n8n-ai-workflows](https://github.com/captof-omuamua/n8n-ai-workflows) | Three n8n workflows with LLM steps: lead qualification, invoice inbox to sheet, daily digest; retries, idempotency, error handler | **53/53** end-to-end checks against local mocks |
 | [sheet-doctor](https://github.com/captof-omuamua/sheet-doctor) | Messy Excel/CSV to a cleaned workbook, issue log and dashboard | Found **99.96%** of 5,283 planted problems; all 4,558 auto-fixes correct |
 | [scrape-kit](https://github.com/captof-omuamua/scrape-kit) | Config-driven scraper with validation, crash-safe resume and change reports | 1,000 products from 1,050 pages, **100%** of records valid |
 
