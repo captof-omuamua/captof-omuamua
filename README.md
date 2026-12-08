@@ -4,7 +4,7 @@
 
 I make AI systems faster and cheaper to run, and report speed and cost next to accuracy, against a baseline.
 
-[LinkedIn](https://www.linkedin.com/in/sisir-kausthubh/)
+[Portfolio](https://captof-omuamua.github.io) · [LinkedIn](https://www.linkedin.com/in/sisir-kausthubh/)
 
 ---
 
@@ -47,6 +47,10 @@ It refuses correctly 98–99% of the time when the company's filings are removed
 | [catalog-automation-agent](https://github.com/captof-omuamua/catalog-automation-agent) | Agent that fills in and checks product attributes from photos, with human review (LangGraph, MCP) | **79.2%** auto-tagged at **94.6%** accuracy; no lost or duplicate writes in a crash test |
 | [visual-product-tagging](https://github.com/captof-omuamua/visual-product-tagging) | A 4B vision-language model, LoRA-tuned, tags attributes from photos | **85.3%** on ImplicitAVE (GPT-4V: 86.8%) |
 | [document-extraction-pipeline](https://github.com/captof-omuamua/document-extraction-pipeline) | Receipts and GST invoices to checked data | **84.0** field F1 on CORD (Donut: 83.3, same scorer; 84.1 in paper) |
+| [site-concierge](https://github.com/captof-omuamua/site-concierge) | Website chat assistant: answers only from the site's pages with cited sources; refuses and takes a lead when unsure | **86.7%** of unanswerable questions refused on a frozen 60-question test (20% false refusals, reported) |
+| [lead-verify](https://github.com/captof-omuamua/lead-verify) | Cleans and verifies B2B lead lists: email, phone and domain checks, fuzzy dedupe, full change log | **99.6%** duplicate-pair F1 on synthetic 5,000-lead lists |
+| [sheet-doctor](https://github.com/captof-omuamua/sheet-doctor) | Messy Excel/CSV to a cleaned workbook, issue log and dashboard | Found **99.96%** of 5,283 planted problems; all 4,558 auto-fixes correct |
+| [scrape-kit](https://github.com/captof-omuamua/scrape-kit) | Config-driven scraper with validation, crash-safe resume and change reports | 1,000 products from 1,050 pages, **100%** of records valid |
 
 ---
 
