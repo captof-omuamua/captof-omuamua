@@ -6,6 +6,8 @@ I make AI systems faster and cheaper to run, and report speed and cost next to a
 
 [Portfolio](https://captof-omuamua.github.io) · [LinkedIn](https://www.linkedin.com/in/sisir-kausthubh/)
 
+**Hire me:** [Upwork](https://www.upwork.com/freelancers/~01c7de034bef5d603e) · [Fiverr](https://www.fiverr.com/sisir_k) · [Freelancer](https://www.freelancer.com/u/Sisirkausthubh99)
+
 ---
 
 ## A robot model, 7.7× faster at the same task success
